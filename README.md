@@ -16,7 +16,7 @@ I ship products that sit at the intersection of **data, finance, and user experi
 ## Currently
 
 - 🔨 Building fintech products from 0→1
-- 📐 Sharpening applied ML & econometrics chops
+- 📐 Sharpening applied AI products
 - 🧪 Side projects that put theory into practice
 
 ## Let's Connect
