@@ -6,12 +6,14 @@ I'm Howard (Sheng-Hau) Peng, a data-driven product manager who owns end-to-end p
 
 I ship products that sit at the intersection of **data, finance, and user experience**.
 
-## Technical Toolkit
+## Toolkit
 
-- **Languages:** Python (NumPy · Pandas · Scikit-Learn · PyTorch · TensorFlow · PySpark) · R · SQL
-- **Analytics & ML:** A/B Testing · Causal Inference · Bayesian Modeling · Time Series · NLP · LLM
-- **Data & Visualization:** Tableau · Power BI · GCP (BigQuery) · Excel
-- **Other:** Git · Jupyter · MATLAB · Stata · Blockchain
+- **Languages:** Python (Pandas · NumPy · Scikit-Learn · PyTorch · PySpark) · SQL · R
+- **AI & LLM Engineering:** Claude Code (agentic workflows) · Local LLM Deployment (Ollama) · LLM Gateway Integration · Prompt Engineering
+- **Analytics & Quant Modeling:** A/B Testing · Causal Inference · Bayesian Modeling · Time Series · Monte Carlo
+- **Data & Visualization:** BigQuery (GCP) · Tableau · Power BI · KPI Dashboards · Excel
+- **Product & Delivery:** Data Pipeline Optimization · Integration Playbooks
+- **Other:** Git · Jupyter · Blockchain / Deribit API
 
 ## Currently
 
@@ -21,7 +23,7 @@ I ship products that sit at the intersection of **data, finance, and user experi
 
 ## Let's Connect
 
-🌐 [howard0911.github.io](https://howard0911.github.io)
+🌐 [shenghaupeng.com](https://shenghaupeng.com)
   
 ### Leetcode Dashboard:
 ![](https://leetcard.jacoblin.cool/howardpeng911?ext=heatmap)
