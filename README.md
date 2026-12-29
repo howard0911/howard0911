@@ -13,7 +13,7 @@ I ship products that sit at the intersection of **data, finance, and user experi
 - **Languages & Data:** Python (Pandas · NumPy · Scikit-Learn · PyTorch · PySpark) · SQL · R · BigQuery (GCP) · Supabase · SQLite
 - **Analytics & Quant Modeling:** A/B Testing · Causal Inference · Bayesian Modeling · Time Series · Monte Carlo · Exchange Reconciliation
 - **Product & Visualization:** Tableau · Power BI · KPI Dashboards · Data Pipeline Optimization · Core Banking & Integration Playbooks · Excel
-- **DevOps & APIs:** Docker · Git · GitHub Actions · Jupyter · Trading & Prediction APIs (Alpaca · Binance.US · Kalshi · Polymarket · Deribit)
+- **DevOps & APIs:** Git · Jupyter · Trading & Prediction APIs (Alpaca · Binance.US · Kalshi · Polymarket · Deribit)
 
 ## Currently
 
