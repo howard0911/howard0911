@@ -1,6 +1,6 @@
 # Hi, I'm Howard 👋
 
-I'm Howard (Sheng-Hau) Peng, a data-driven product manager who owns end-to-end platform products in fintech industry in Chicago. My work focuses on owning complex financial systems, transforming manual workflows into scalable, automated platforms, and turning data and AI capabilities into real operational and product impact.
+I'm Howard, a data-driven product manager who owns end-to-end platform products in fintech industry in Chicago. My work focuses on owning complex financial systems, transforming manual workflows into scalable, automated platforms, and turning data and AI capabilities into real operational and product impact.
 
 ## What I Do
 
@@ -8,12 +8,12 @@ I ship products that sit at the intersection of **data, finance, and user experi
 
 ## Toolkit
 
-- **Languages:** Python (Pandas · NumPy · Scikit-Learn · PyTorch · PySpark) · SQL · R
-- **AI & LLM Engineering:** Claude Code (agentic workflows) · Local LLM Deployment (Ollama) · LLM Gateway Integration · Prompt Engineering
-- **Analytics & Quant Modeling:** A/B Testing · Causal Inference · Bayesian Modeling · Time Series · Monte Carlo
-- **Data & Visualization:** BigQuery (GCP) · Tableau · Power BI · KPI Dashboards · Excel
-- **Product & Delivery:** Data Pipeline Optimization · Integration Playbooks
-- **Other:** Git · Jupyter · Blockchain / Deribit API
+- **AI & LLM Engineering:** Agentic Workflows (Claude Code, Antigravity) · Multi-Agent Systems & Guardrails · Local LLM Deployment (Ollama) · LLM Gateway Integration · Prompt Engineering
+- **Full-Stack & Web:** TypeScript · Next.js · React Flow · FastAPI · Google OAuth · Cloudflare · Vercel · GitHub Pages
+- **Languages & Data:** Python (Pandas · NumPy · Scikit-Learn · PyTorch · PySpark) · SQL · R · BigQuery (GCP) · Supabase · SQLite
+- **Analytics & Quant Modeling:** A/B Testing · Causal Inference · Bayesian Modeling · Time Series · Monte Carlo · Exchange Reconciliation
+- **Product & Visualization:** Tableau · Power BI · KPI Dashboards · Data Pipeline Optimization · Core Banking & Integration Playbooks · Excel
+- **DevOps & APIs:** Docker · Git · GitHub Actions · Jupyter · Trading & Prediction APIs (Alpaca · Binance.US · Kalshi · Polymarket · Deribit)
 
 ## Currently
 
